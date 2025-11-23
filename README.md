@@ -1,0 +1,2 @@
+# safrudin-r.lamadang
+privasi
